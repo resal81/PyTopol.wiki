@@ -13,7 +13,11 @@ You can add `-v` for debug information.
  `top.top` plus one or more `itp` files. Each segment in the `psf` file is converted
  to one `itp` file.
 
-* `psf2top.py` only accepts `xplor` formatted `psf` files, where the columns in the
+* Input formats that `psf2top.py` can read: 
+  ** `PSF` files:
+  ** `PAR` files:
+  ** CHARMM stream files: 
+only accepts `xplor` formatted `psf` files, where the columns in the
   atoms section of the `psf` file are separated by at least one space. If this
   is the case for your `psf` file, make sure there is a `NAMD` keyword in the
   first line of the `psf` file. For more information see
