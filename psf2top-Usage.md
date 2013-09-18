@@ -13,7 +13,7 @@ You can add `-v` for debug information.
  `top.top` plus one or more `itp` files. Each segment in the `psf` file is converted
  to one `itp` file.
 
-* Input formats that `psf2top.py` can read: 
+* Input formats that `psf2top.py` can read:   
     ** `PSF` files:
     
 
