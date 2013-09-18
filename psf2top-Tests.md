@@ -1,11 +1,9 @@
-## Test systems
-
 I used `psf2top.py` to convert several `psf` files to GROMACS format
   and then compared the resulting single-point energies using NAMD 2.9 and
   GROMACS 4.6.3 (double-precision).
 
 
-### Results of select systems
+##### Results of select systems
 
 Notes:
 
