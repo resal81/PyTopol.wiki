@@ -1,4 +1,3 @@
-
 **Notes**:
 
 *  For these tests, first the `psf` file was created and then converted to GROMACS format.
@@ -9,7 +8,6 @@
 *  NAMD version is 2.9 and GROMACS version is 4.6.3.
 
 
-Table 1. Summary of the difference between GROMACS and NAMD energies (kcal/mol). Percentages are shown in the parantheses.
 
 ```
  Table 1. Summary of the difference between GROMACS and NAMD energies (kcal/mol). Percentages are shown in the parantheses.
@@ -25,9 +23,10 @@ Table 1. Summary of the difference between GROMACS and NAMD energies (kcal/mol).
 --------------------------  -----------------  -----------------
 ```
 
-Table 2. Detail of the NAMD and GROMACS energies (kcal/mol) for select systems.
+
 
 ```
+Table 2. Detail of the NAMD and GROMACS energies (kcal/mol) for select systems.
 -----------------------------------------------------------
 002 - AD in vacuum 
                    NAMD   GMX (double)    GMX-NAMD   % |diff|   GMX (single)    GMX-NAMD   % |diff|
