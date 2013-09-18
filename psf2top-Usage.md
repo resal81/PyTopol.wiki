@@ -16,15 +16,15 @@ You can add `-v` for debug information.
 * Input formats that `psf2top.py` can read (see also [here](http://www.ks.uiuc.edu/Training/Tutorials/namd/namd-tutorial-unix-html/node21.html)):
 
 ```
-  ** `PSF` files:    
+  ** PSF files:    
      ** If generated using VMD/psfgen, are OK and readable.
-     ** If created using `X-PLOR`, they are not readable. First convert them to the above form using psfgen.
+     ** If created using X-PLOR, they are not readable. First convert them to the above form using psfgen.
     
-  ** `PAR` files:
+  ** PAR files:
      ** CHARMM-format is OK and readable.
-     ** `X-PLOR`-format is not currently supported.
+     ** X-PLOR format is not currently supported.
 
-  ** `STR` file (CHARMM stream files): readable as parameter files.
+  ** STR file (CHARMM stream files): readable as parameter files.
 ```
 
 * You should provide all of CHARMM parameter files for the atoms in your `psf`
