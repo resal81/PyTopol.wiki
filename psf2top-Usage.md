@@ -14,8 +14,7 @@ You can add `-v` for debug information.
  to one `itp` file.
 
 * Input formats that `psf2top.py` can read: 
-
-  ** `PSF` files:
+** `PSF` files:
 
   ** `PAR` files:
 
