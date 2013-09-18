@@ -14,12 +14,13 @@ You can add `-v` for debug information.
  to one `itp` file.
 
 * Input formats that `psf2top.py` can read:   
+
     ** `PSF` files:
     
 
   ** `PAR` files:
 
-  ** CHARMM stream files: 
+  ** `STR` file (CHARMM stream files): 
 
 only accepts `xplor` formatted `psf` files, where the columns in the
   atoms section of the `psf` file are separated by at least one space. If this
