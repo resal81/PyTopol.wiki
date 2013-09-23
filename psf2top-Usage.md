@@ -13,6 +13,11 @@ You can add `-v` for debug information.
  `top.top` plus one or more `itp` files. Each segment in the `psf` file is converted
  to one `itp` file.
 
+* If you have disulfide bridges in the system:   
+    ** After patching the S-S bonds during `psf` preparation (using psfgen or autopsf), make sure to regenerate angles and dihedrals after patches.   
+    ** Also make sure that the residues that share a S-S bond are both in the same segment in the `psf` file.
+     
+
 * Input formats that `psf2top.py` can read (see also [here](http://www.ks.uiuc.edu/Training/Tutorials/namd/namd-tutorial-unix-html/node21.html)):
 
 ```
@@ -45,4 +50,3 @@ You can add `-v` for debug information.
     `charmm27.ff` water models.
   * Also add the necessary atom types (for the chosen water model and ions) at the end of
    `[atomtypes]` in the `top.top` file.
-
