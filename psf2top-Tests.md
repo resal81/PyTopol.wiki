@@ -6,6 +6,7 @@
 *  `GMX-NAMD` is the absolute difference (i.e. `gromacs-namd`) and `% |diff|` is
    `(gromacs-namd)/namd * 100`.
 *  NAMD version is 2.9 and GROMACS version is 4.6.3.
+*  For testing your own systems, make sure they are minimized before comparing the energies.
 
 
 
